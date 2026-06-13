@@ -236,7 +236,7 @@ class _SearchFlightCardState extends State<SearchFlightCard> {
             child: ElevatedButton(
               onPressed: _searchFlights,
               style: ElevatedButton.styleFrom(
-                backgroundColor: AppColors.primary,
+                backgroundColor: const Color.fromARGB(255, 9, 170, 182),
                 foregroundColor: Colors.white,
                 padding: const EdgeInsets.symmetric(vertical: 16),
                 shape: RoundedRectangleBorder(

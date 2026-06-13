@@ -13,8 +13,8 @@ class HeaderWidget extends StatelessWidget {
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
           colors: [
-            AppColors.primary,
-            AppColors.secondary,
+            Color.fromARGB(255, 7, 87, 81),
+            Color.fromARGB(255, 0, 255, 247),
           ],
         ),
         borderRadius: BorderRadius.only(
@@ -44,7 +44,7 @@ class HeaderWidget extends StatelessWidget {
                   ),
                   const SizedBox(width: 12),
                   const Text(
-                    'SkyTicket',
+                    'TERBANG CEPAT',
                     style: TextStyle(
                       color: Colors.white,
                       fontSize: 24,
@@ -98,7 +98,7 @@ class HeaderWidget extends StatelessWidget {
           ),
           const SizedBox(height: 24),
           const Text(
-            'Halo, Yadit! 👋',
+            'Halo, Yusril 👋',
             style: TextStyle(
               color: Colors.white,
               fontSize: 18,

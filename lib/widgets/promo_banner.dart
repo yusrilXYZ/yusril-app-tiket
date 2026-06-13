@@ -21,8 +21,8 @@ class PromoBanner extends StatelessWidget {
         decoration: BoxDecoration(
           gradient: const LinearGradient(
             colors: [
-              Color(0xFF667EEA),
-              Color(0xFF764BA2),
+              Color.fromARGB(255, 11, 218, 250),
+              Color.fromARGB(255, 31, 235, 239),
             ],
           ),
           borderRadius: BorderRadius.circular(AppConstants.borderRadius),

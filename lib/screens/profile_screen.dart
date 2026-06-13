@@ -19,7 +19,7 @@ class ProfileScreen extends StatelessWidget {
                 decoration: BoxDecoration(
                   gradient: const LinearGradient(
                     colors: [
-                      AppColors.primary,
+                      Color.fromARGB(255, 16, 174, 222),
                       AppColors.secondary,
                     ],
                   ),
@@ -38,7 +38,7 @@ class ProfileScreen extends StatelessWidget {
                     ),
                     const SizedBox(height: 16),
                     const Text(
-                      'Yadit Firmansyah',
+                      'Yusril',
                       style: TextStyle(
                         color: Colors.white,
                         fontSize: 20,
@@ -47,7 +47,7 @@ class ProfileScreen extends StatelessWidget {
                     ),
                     const SizedBox(height: 4),
                     const Text(
-                      'yadit@example.com',
+                      'yusril@example.com',
                       style: TextStyle(
                         color: Colors.white70,
                         fontSize: 14,

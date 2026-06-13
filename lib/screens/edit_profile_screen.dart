@@ -10,8 +10,8 @@ class EditProfileScreen extends StatefulWidget {
 
 class _EditProfileScreenState extends State<EditProfileScreen> {
   final _formKey = GlobalKey<FormState>();
-  final _nameController = TextEditingController(text: 'Yadit Firmansyah');
-  final _emailController = TextEditingController(text: 'yadit@example.com');
+  final _nameController = TextEditingController(text: 'Y');
+  final _emailController = TextEditingController(text: 'yusril@example.com');
   final _phoneController = TextEditingController(text: '081234567890');
 
   @override
@@ -32,7 +32,7 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
             children: [
               const CircleAvatar(
                 radius: 60,
-                backgroundColor: AppColors.primary,
+                backgroundColor: Color.fromARGB(255, 7, 171, 242),
                 child: Icon(
                   Icons.person_rounded,
                   size: 70,
